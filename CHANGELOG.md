@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.6.2](https://github.com/beanbeanjuice/CoffeeCalendar/compare/coffee-calendar-v0.6.1...coffee-calendar-v0.6.2) (2026-11-29)
+
+
+### Bug Fixes
+
+* **deps-dev:** bump @types/node from 26.6.6 to 26.6.11 ([#37](https://github.com/beanbeanjuice/CoffeeCalendar/issues/37)) ([e7b1faa](https://github.com/beanbeanjuice/CoffeeCalendar/commit/e7b1faad09dbfe71476fe9d8061ddb43fe245428))
+* **deps-dev:** bump @types/react from 19.3.0 to 19.3.3 ([#38](https://github.com/beanbeanjuice/CoffeeCalendar/issues/38)) ([a02ef54](https://github.com/beanbeanjuice/CoffeeCalendar/commit/a02ef54512d141c77f25d879e7d8fd1e6446cd33))
+* **deps:** bump @mui/material from 9.5.0 to 9.6.0 ([#39](https://github.com/beanbeanjuice/CoffeeCalendar/issues/39)) ([e92d3de](https://github.com/beanbeanjuice/CoffeeCalendar/commit/e92d3de9467627628acb970cf0c3fff6ef519fa3))
+* **deps:** bump @mui/material-nextjs from 9.5.0 to 9.6.0 ([#40](https://github.com/beanbeanjuice/CoffeeCalendar/issues/40)) ([cf72199](https://github.com/beanbeanjuice/CoffeeCalendar/commit/cf721991ef18df3edd71045cb6a3d4ec58da0b85))
+* **deps:** bump dompurify from 3.4.18 to 3.5.0 ([#41](https://github.com/beanbeanjuice/CoffeeCalendar/issues/41)) ([e6b4df8](https://github.com/beanbeanjuice/CoffeeCalendar/commit/e6b4df8bed92511b1f42b90498fd028ce4a699d9))
+
 ## [0.6.1](https://github.com/beanbeanjuice/CoffeeCalendar/compare/coffee-calendar-v0.6.0...coffee-calendar-v0.6.1) (2026-11-22)
 
 
