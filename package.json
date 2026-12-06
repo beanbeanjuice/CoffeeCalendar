@@ -12,7 +12,7 @@
     "@emotion/cache": "^11.14.0",
     "@emotion/styled": "^11.14.1",
     "@fullcalendar/react": "^7.1.5",
-    "@mui/icons-material": "^9.5.0",
+    "@mui/icons-material": "^9.6.0",
     "@mui/material": "^9.6.0",
     "@mui/material-nextjs": "^9.6.0",
     "dompurify": "^3.5.1",
