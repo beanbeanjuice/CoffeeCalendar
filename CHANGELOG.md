@@ -1,5 +1,26 @@
 # Changelog
 
+## [0.7.0](https://github.com/beanbeanjuice/CoffeeCalendar/compare/coffee-calendar-v0.6.2...coffee-calendar-v0.7.0) (2026-12-06)
+
+
+### Features
+
+* [GH-0048] Update Dependabot ([#49](https://github.com/beanbeanjuice/CoffeeCalendar/issues/49)) ([75ccc2e](https://github.com/beanbeanjuice/CoffeeCalendar/commit/75ccc2e842d4e6108e4609a6acc6b8e9744a435b))
+
+
+### Bug Fixes
+
+* **deps-dev:** bump eslint-config-next from 16.4.6 to 16.5.0 ([#44](https://github.com/beanbeanjuice/CoffeeCalendar/issues/44)) ([eba38f2](https://github.com/beanbeanjuice/CoffeeCalendar/commit/eba38f2a3962c401465cb3df40eebb581dc23b2d))
+* **deps:** bump @mui/icons-material from 9.5.0 to 9.6.0 ([#43](https://github.com/beanbeanjuice/CoffeeCalendar/issues/43)) ([5f204c6](https://github.com/beanbeanjuice/CoffeeCalendar/commit/5f204c6835b4249f0fa11fe308b6e234cd6b5e93))
+* **deps:** bump actions/checkout from 6 to 7 ([#54](https://github.com/beanbeanjuice/CoffeeCalendar/issues/54)) ([244281d](https://github.com/beanbeanjuice/CoffeeCalendar/commit/244281d6d78d9aed51dad32f42219020ed35dcd3))
+* **deps:** bump actions/setup-node from 6 to 7 ([#52](https://github.com/beanbeanjuice/CoffeeCalendar/issues/52)) ([6171399](https://github.com/beanbeanjuice/CoffeeCalendar/commit/61713997adcba721d0ee674cd2895ba2ae43755d))
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#55](https://github.com/beanbeanjuice/CoffeeCalendar/issues/55)) ([3b2f8a6](https://github.com/beanbeanjuice/CoffeeCalendar/commit/3b2f8a6bc4dbf4e7886f0270cf750247646e59dd))
+* **deps:** bump dompurify from 3.5.0 to 3.5.1 ([#46](https://github.com/beanbeanjuice/CoffeeCalendar/issues/46)) ([03e1406](https://github.com/beanbeanjuice/CoffeeCalendar/commit/03e1406982a8bbc986813e40d5de9c5361945c72))
+* **deps:** bump googleapis/release-please-action from 4 to 5 ([#51](https://github.com/beanbeanjuice/CoffeeCalendar/issues/51)) ([95aa9f7](https://github.com/beanbeanjuice/CoffeeCalendar/commit/95aa9f7dc9aac8208095a1df857caf9eb9e45c2b))
+* **deps:** bump next from 16.4.6 to 16.5.0 ([#45](https://github.com/beanbeanjuice/CoffeeCalendar/issues/45)) ([e887f32](https://github.com/beanbeanjuice/CoffeeCalendar/commit/e887f321b98f4357e07bdcd918aecb2edaa0e612))
+* **deps:** bump pnpm/action-setup from 4 to 6 ([#53](https://github.com/beanbeanjuice/CoffeeCalendar/issues/53)) ([8c5802a](https://github.com/beanbeanjuice/CoffeeCalendar/commit/8c5802a490f5bf1be5c529283eca1bd78006b8c5))
+* **deps:** bump temporal-polyfill from 1.0.8 to 1.0.9 ([#47](https://github.com/beanbeanjuice/CoffeeCalendar/issues/47)) ([d3f5895](https://github.com/beanbeanjuice/CoffeeCalendar/commit/d3f58952c71550b5afa5287bb05171d7c4777f57))
+
 ## [0.6.2](https://github.com/beanbeanjuice/CoffeeCalendar/compare/coffee-calendar-v0.6.1...coffee-calendar-v0.6.2) (2026-11-29)
 
 
