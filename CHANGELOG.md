@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.7.1](https://github.com/beanbeanjuice/CoffeeCalendar/compare/coffee-calendar-v0.7.0...coffee-calendar-v0.7.1) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps-dev:** bump eslint-config-next from 16.5.0 to 16.5.1 ([#56](https://github.com/beanbeanjuice/CoffeeCalendar/issues/56)) ([a211ed9](https://github.com/beanbeanjuice/CoffeeCalendar/commit/a211ed9560b5f581631b666ea5dd2b1bceeab5d5))
+* **deps:** bump next from 16.5.0 to 16.5.1 ([#57](https://github.com/beanbeanjuice/CoffeeCalendar/issues/57)) ([9ed232f](https://github.com/beanbeanjuice/CoffeeCalendar/commit/9ed232f86d927111b6214c3cd141d943e7c87abe))
+* **deps:** bump sass from 1.108.2 to 1.109.0 ([#58](https://github.com/beanbeanjuice/CoffeeCalendar/issues/58)) ([8daac34](https://github.com/beanbeanjuice/CoffeeCalendar/commit/8daac344846bb026a8280ec9946bc7863adcce4d))
+
 ## [0.7.0](https://github.com/beanbeanjuice/CoffeeCalendar/compare/coffee-calendar-v0.6.2...coffee-calendar-v0.7.0) (2026-12-06)
 
 
